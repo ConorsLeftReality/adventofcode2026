@@ -1,0 +1,3 @@
+## Avoid inputs
+*.txt
+*input*
